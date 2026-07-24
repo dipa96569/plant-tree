@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World's Best Online Plant Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-secondary fixed-top">
+            <div class="container">
+                <a class="navbar-brand brand" href="#">Plant A Tree</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active navname" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navname" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navname" aria-current="page" href="./product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active navname" aria-current="page" href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2 w-100" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="banner">
+            <div class="container">
+                <div class="row">
+                    <div id="carouselExampleIndicators" class="carousel slide">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="./assets/images/1.jpg" class="d-block w-100" alt="Banner">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./assets/images/banner2.jpg" class="d-block w-100" alt="Banner">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="./assets/images/banner3.jpg" class="d-block w-100" alt="Banner">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container py-5">
+                <h1 class="py-2 text-center">About Us</h1>
+                <div class="row">
+                    <div class="col-lg-6 align-items-center d-flex">
+                        <img src="./assets/images/2.jpg" class="img-fluid" alt="" width="450">
+                    </div>
+                    <div class="col-lg-6">
+                        <p> <strong>Welcome to Plantition – World’s Best Online Plant Store.</strong> <br>
+
+                            At Plantition, we believe that bringing nature into your living space transforms more than
+                            just your surroundings—it enriches your life. What started as a passion for lush
+                            greenery and sustainable living has grown into a global online destination for plant lovers,
+                            home gardeners, and eco-conscious enthusiasts. <br><br>
+
+                            We curate a diverse selection of vibrant flowering plants, fruit-bearing trees, and fresh
+                            vegetable starts, delivering nursery-quality plants straight to your doorstep.Every
+                            plant in our collection is carefully nurtured by expert growers to ensure it arrives
+                            healthy, thriving, and ready to flourish in your garden or home. <br><br>
+
+                            Our mission goes beyond selling plants: for every purchase you make, we support global
+                            reforestation efforts by planting trees around the world. Join us in making the planet
+                            greener, one plant at a time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="product">
+            <div class="container py-5">
+                <h1 class="text-center py-2">Explore Our Botanical Collection</h1>
+                <div id="live-clock"></div>
+                <div class="row d-flex justify-content-between">
+                    <h5>🌸 Blooming & Floral</h5>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/4.webp" class="card-img-top" alt="Lily">
+                        <div class="card-body">
+                            <h5 class="card-title">Lily</h5>
+                            <p class="card-text">An elegant blossom bringing timeless beauty to gardens.</p>
+                            <h4>$6</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/5.webp" class="card-img-top" alt="Tulip">
+                        <div class="card-body">
+                            <h5 class="card-title">Tulip</h5>
+                            <p class="card-text">Brighten your garden with iconic spring floral beauty.</p>
+                            <h4>$6</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/6.webp" class="card-img-top" alt="Daffodil">
+                        <div class="card-body">
+                            <h5 class="card-title">Daffodil</h5>
+                            <p class="card-text">Bright yellow trumpet flowers bringing joy to spring.</p>
+                            <h4>$6</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <h5>🍎 Fruit-Bearing Trees</h5>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/mulberry.jpg" class="card-img-top" alt="Mulberry">
+                        <div class="card-body">
+                            <h5 class="card-title">Mulberry</h5>
+                            <p class="card-text">The most unique fruit plant in the world.</p>
+                            <h4>$8</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/8.jpg" class="card-img-top" alt="Cherry">
+                        <div class="card-body">
+                            <h5 class="card-title">Cherry</h5>
+                            <p class="card-text">The most unique fruit plant in the world.</p>
+                            <h4>$8</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/9.webp" class="card-img-top" alt="Mango">
+                        <div class="card-body">
+                            <h5 class="card-title">Mango</h5>
+                            <p class="card-text">The most unique fruit plant in the world.</p>
+                            <h4>$8</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <h5>🥦 Organic Garden Greens</h5>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/cauliflower.webp" class="card-img-top" alt="Cauliflower">
+                        <div class="card-body">
+                            <h5 class="card-title">Cauliflower</h5>
+                            <p class="card-text">A versatile, nutrient-packed vegetable for healthy and delicious home cooking.</p>
+                            <h4>$5</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/11.webp" class="card-img-top" alt="Zucchini">
+                        <div class="card-body">
+                            <h5 class="card-title">Zucchini</h5>
+                            <p class="card-text">The ultimate fast-producing veggie for your garden harvest.</p>
+                            <h4>$5</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                    <div class="card my-3 p-0" style="width: 18rem;">
+                        <img src="./assets/images/12.webp" class="card-img-top" alt="Brinjal">
+                        <div class="card-body">
+                            <h5 class="card-title">Brinjal</h5>
+                            <p class="card-text">A rich, glossy purple vegetable bursting with delicious garden flavor.</p>
+                            <h4>$5</h4>
+                            <a href="#" class="btn btn-success w-100">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container py-5">
+                <h1 class="text-center py-2">Contact Us</h1>
+                <div class="row">
+                    <form>
+                        <label for="name">Your Name *</label>
+                        <input type="text" name="name" class="form-control w-100 my-3" required>
+                        <label for="email">Your E-mail *</label>
+                        <input type="email" name="email" class="form-control w-100 my-3" required>
+                        <label for="msg">Your Queries</label>
+                        <textarea name="msg" id="message" class="form-control w-100 my-3" rows="5"></textarea>
+                        <button class="submitbtn btn btn-success w-100 my-3" type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div>&copy; 2026 Plantition. All Rights reserved.</div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
+
+
+</body>
+
+</html>
